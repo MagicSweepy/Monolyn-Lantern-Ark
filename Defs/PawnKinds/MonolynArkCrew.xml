@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef ParentName="MNBasePawnKind">
+    <defName>Monolyn_LanternArkCrew</defName>
+    <label>lantern ark crew</label>
+    <factionLeader>false</factionLeader>
+    <combatPower>45</combatPower>
+    <isFighter>false</isFighter>
+    <apparelTags>
+      <li>MNTraveler</li>
+    </apparelTags>
+    <apparelMoney>
+      <min>0</min>
+      <max>0</max>
+    </apparelMoney>
+    <apparelRequired>
+      <li>MonolynWhiteLantern</li>
+      <li>Apparel_Vacsuit</li>
+      <li>Apparel_VacsuitHelmet</li>
+    </apparelRequired>
+    <techHediffsRequired>
+      <li>MindBlocker</li>
+    </techHediffsRequired>
+    <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+    <weaponMoney>0</weaponMoney>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>MNTraveler</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+  </PawnKindDef>
+</Defs>

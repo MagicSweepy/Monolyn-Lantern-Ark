@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenPartDef>
+    <defName>LanternArkArrival</defName>
+    <label>arrival by Lantern Ark</label>
+    <category>StartingItem</category>
+    <selectionWeight>0</selectionWeight>
+    <summaryPriority>900</summaryPriority>
+    <scenPartClass>MonolynLanternArk.ScenPart_LanternArkArrival</scenPartClass>
+  </ScenPartDef>
+</Defs>

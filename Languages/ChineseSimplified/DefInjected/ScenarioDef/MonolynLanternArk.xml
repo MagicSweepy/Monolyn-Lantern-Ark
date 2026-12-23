@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MonolynLanternArk.label>提灯方舟</MonolynLanternArk.label>
+  <MonolynLanternArk.description>你和同伴于轨道中继站旁的逆重飞船上一同醒来。\n未知与恐惧在黑暗的船舱内蔓延，你已不记得自己属于何处，也不记得为何会在飞船上醒来。当你的船员尝试离开飞船时，位于中继站上的机械族信标开始轰隆作响，也惊醒了遥远的机械主巢。远方的机械主巢放出猎手，循迹而来，它们将追杀你到天涯海角。\n\n修复高塔，收集逆重板，驾驶提灯方舟逃向行星表面寻找安全落点。\n\n注意：这是个高难度的剧本，不建议新玩家尝试。</MonolynLanternArk.description>
+  <MonolynLanternArk.scenario.name>提灯方舟</MonolynLanternArk.scenario.name>
+  <MonolynLanternArk.scenario.description>你和同伴于轨道中继站旁的逆重飞船上一同醒来。\n未知与恐惧在黑暗的船舱内蔓延，你已不记得自己属于何处，也不记得为何会在飞船上醒来。当你的船员尝试离开飞船时，位于中继站上的机械族信标开始轰隆作响，也惊醒了遥远的机械主巢。远方的机械主巢放出猎手，循迹而来，它们将追杀你到天涯海角。\n\n注意：这是个高难度的剧本，不建议新玩家尝试。</MonolynLanternArk.scenario.description>
+  <MonolynLanternArk.scenario.summary>讲述了一群在太空中流浪的墨诺灵的故事。</MonolynLanternArk.scenario.summary>
+  <MonolynLanternArk.scenario.parts.ConfigurePawnsXenotypes.customSummary>以三名墨诺灵开局，初始生成更大的飞船，并在船体内生成一座锈蚀高塔。</MonolynLanternArk.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+  <MonolynLanternArk.scenario.parts.GameStartDialog.text>你和同伴于轨道中继站旁的逆重飞船上一同醒来。一座机械族信标已被唤醒，远方的机械主巢正循着信号锁定你们，它们将追杀你到天涯海角。\n\n尽可能搜刮中继站，修复高塔，然后驾驶飞船前往下方的行星。\n\n要发射逆重飞船，选中飞船控制台，再选择「发射」指令。\n\n在世界地图上选择「查看星球」来挑选降落点。\n\n无论你们走到哪里，机械族最终都会找到你们。要终结这一切，必须找到并摧毁机械主巢本身。</MonolynLanternArk.scenario.parts.GameStartDialog.text>
+</LanguageData>

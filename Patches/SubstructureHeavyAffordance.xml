@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The ship draws its floor as Substructure, which only advertises the
+       Substructure affordance. Heavy buildings (the Rusted Tower among them)
+       are spawned on it with forced affordance, so let Sketch.Add accept them
+       without wiping the Substructure floor out from under them. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="Substructure"]/affordances/li[text()="Heavy"]</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="Substructure"]/affordances</xpath>
+      <value>
+        <li>Heavy</li>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

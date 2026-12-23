@@ -1,0 +1,6 @@
+# C sharp
+Source/bin/
+Source/obj/
+
+# tool
+.vscode
